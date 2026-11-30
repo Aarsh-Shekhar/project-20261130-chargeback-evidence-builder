@@ -1,0 +1,146 @@
+[
+  {
+    "id": "dispute-001",
+    "exposure": 29401,
+    "signal": 0.162,
+    "urgency": 8
+  },
+  {
+    "id": "dispute-002",
+    "exposure": 4453,
+    "signal": 0.691,
+    "urgency": 4
+  },
+  {
+    "id": "dispute-003",
+    "exposure": 48532,
+    "signal": 0.774,
+    "urgency": 6
+  },
+  {
+    "id": "dispute-004",
+    "exposure": 27697,
+    "signal": 0.52,
+    "urgency": 8
+  },
+  {
+    "id": "dispute-005",
+    "exposure": 40923,
+    "signal": 0.303,
+    "urgency": 3
+  },
+  {
+    "id": "dispute-006",
+    "exposure": 47267,
+    "signal": 0.881,
+    "urgency": 6
+  },
+  {
+    "id": "dispute-007",
+    "exposure": 54166,
+    "signal": 0.189,
+    "urgency": 6
+  },
+  {
+    "id": "dispute-008",
+    "exposure": 22403,
+    "signal": 0.886,
+    "urgency": 1
+  },
+  {
+    "id": "dispute-009",
+    "exposure": 83391,
+    "signal": 0.564,
+    "urgency": 1
+  },
+  {
+    "id": "dispute-010",
+    "exposure": 70362,
+    "signal": 0.418,
+    "urgency": 1
+  },
+  {
+    "id": "dispute-011",
+    "exposure": 8824,
+    "signal": 0.106,
+    "urgency": 8
+  },
+  {
+    "id": "dispute-012",
+    "exposure": 66655,
+    "signal": 0.147,
+    "urgency": 7
+  },
+  {
+    "id": "dispute-013",
+    "exposure": 67960,
+    "signal": 0.381,
+    "urgency": 9
+  },
+  {
+    "id": "dispute-014",
+    "exposure": 2882,
+    "signal": 0.457,
+    "urgency": 6
+  },
+  {
+    "id": "dispute-015",
+    "exposure": 80620,
+    "signal": 0.93,
+    "urgency": 7
+  },
+  {
+    "id": "dispute-016",
+    "exposure": 42023,
+    "signal": 0.565,
+    "urgency": 7
+  },
+  {
+    "id": "dispute-017",
+    "exposure": 5948,
+    "signal": 0.198,
+    "urgency": 4
+  },
+  {
+    "id": "dispute-018",
+    "exposure": 9555,
+    "signal": 0.824,
+    "urgency": 4
+  },
+  {
+    "id": "dispute-019",
+    "exposure": 24958,
+    "signal": 0.47,
+    "urgency": 9
+  },
+  {
+    "id": "dispute-020",
+    "exposure": 89449,
+    "signal": 0.866,
+    "urgency": 7
+  },
+  {
+    "id": "dispute-021",
+    "exposure": 36959,
+    "signal": 0.808,
+    "urgency": 9
+  },
+  {
+    "id": "dispute-022",
+    "exposure": 21164,
+    "signal": 0.32,
+    "urgency": 8
+  },
+  {
+    "id": "dispute-023",
+    "exposure": 89492,
+    "signal": 0.715,
+    "urgency": 5
+  },
+  {
+    "id": "dispute-024",
+    "exposure": 22987,
+    "signal": 0.464,
+    "urgency": 1
+  }
+]
